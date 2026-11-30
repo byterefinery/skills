@@ -2,6 +2,25 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2026-11-30 — General Collection Version Batch
+
+### Added
+- **celld-0-6-3** — self-hosted distributed Durable Objects runtime (skills-general, replaces 0.2.1)
+- **duckdb-2-0-1** — DuckDB 2.0.1 C++ codebase (skills-general)
+- **imagemagick-7-1-2-36** — ImageMagick CLI (skills-general, replaces 7.1.2-26)
+- **open-meteo-1-8-0** — Open-Meteo API server 1.8.0 (skills-general, replaces 1.5.3)
+- **pandoc-3-14** — Pandoc 3.14 CLI (skills-general, replaces 3.10)
+- **pi-1-7-0** — Pi coding-agent harness 1.7.0 (skills-general, replaces 0.84.3)
+- **poppler-26-11-0** — poppler CLI tools (skills-general, replaces 26.08.0)
+- **rqlite-10-8-1** — rqlite 10.8.1 (skills-general, replaces 10.2.7)
+- **usearch-2-26-6** — USearch 2.26.6 (skills-general, replaces 2.26.0)
+
+### Deprecated
+- **brew-6-0-15**, **cbc-2-10-13**, **celld-0-2-1**, **duckdb-1-5-3**, **emscripten-6-0-1**, **ffmpeg-8-1-2**, **ghostpdl-10-07-1**, **imagemagick-7-1-2-26**, **jq-1-8-2**, **litestream-0-5-16**, **nix-2-35-1**, **open-meteo-1-5-3**, **pandoc-3-10**, **pi-0-84-3**, **pkgx-2-11-0**, **poppler-26-08-0**, **redis-8-10-0**, **rqlite-10-2-7**, **sqlite-3-53-4**, **usearch-2-26-0**, **valkey-9-1-1**, **yq-4-53-3** (skills-general)
+
+### Changed
+- **README** — general table regenerated (9 skills); total 171 → 160
+
 ## 2026-11-30 — Version Bumps: SolidJS, docTR, yq; PDF Tooling Housekeeping
 
 ### Added
