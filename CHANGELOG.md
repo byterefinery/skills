@@ -2,6 +2,146 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2026-11-30 — Version Bumps: SolidJS, docTR, yq; PDF Tooling Housekeeping
+
+### Added
+- **camelot-2-2-0** — PDF table extraction into pandas/CSV/JSON/Excel/HTML/SQLite (skills-python)
+- **doctr-1-2-0** — PyTorch-based OCR toolkit (skills-python)
+- **yq-4-4-5** — jq-based YAML/XML/TOML CLI processor (skills-python)
+- **solid-2-0-4** — SolidJS 2.0 API (skills-javascript)
+
+### Deprecated
+- **camelot-2-0-0**, **docling-2-115-0**, **doctr-1-9-0**, **doctr-1-0-1**, **yq-4-1-2** (skills-python)
+- **solid-1-9-16**, **solid-2-0-0-rc-0** (skills-javascript)
+
+### Changed
+- **README** — tables regenerated; 178 → 173 skills total (python 71 → 68, javascript 53 → 51)
+
+## 2026-11-27 — Web Framework & UI Skill Updates, Reference Restorations
+
+### Added
+- **camelot-2-2-0** (skills-python)
+- **doctr-1-9-0** (skills-python)
+
+### Changed
+- **dspy** — skill updated 3.3.1 → 3.5.0 (skills-python)
+- **docling** — skill updated 2.153.0 → 2.154.0 (skills-python)
+- **ruff-0-17-6** — skill rewritten with a six-file reference layout (skills-python)
+- **alpinejs-3-17-5** — ported @alpinejs/ui headless-components reference, verified against v3.17.5 source (skills-javascript)
+- **vue-router-5-5-2** — completed skill (route prop, loadRouteLocation, state, query parsing, v4→v5 migration, dangling ref fixed) (skills-javascript)
+- **cytoscape**, **vega-lite**, **solid-meta**, **oat** — restored missing reference content (skills-javascript)
+- **mermaid-12-3-0**, **vega-lite-6-5-0** — validation scripts ported to the new versions (skills-javascript)
+- **chart-js-4-6-2**, **pinia-4-1-0**, **tailwindcss-4-3-5**, **vue-3-5-46** — updated (skills-javascript)
+- **jco-1-42-0**, **docx-preview-0-4-0** — updated (skills-javascript)
+- Removed the superseded `doctr` and `dspy` version directories from the skill tree
+
+## 2026-11-26 — Major Update: Python & JavaScript Skill Version Batch
+
+### Added (skills-python)
+- **aiohttp-3-14-5**, **autogluon-1-6-3**, **basedpyright-1-40-2**, **black-26-10-1**, **duckdb-python-2-0-1**, **dspy-3-5-0**, **doctr-1-9-0**, **docling-2-153-0**, **docling-mcp-3-5-1**, **docling-serve-1-40-0**, **huggingface-hub-2-4-0**, **openai-python-3-60-0**, **openmeteo-requests-1-7-6**, **pandas-3-1-1**, **plotly-py-7-2-0**, **pulp-4-3-1**, **pyodide-314-0-8**, **pyomo-6-11-0**, **pyotp-2-12-1**, **pypdf-7-1-1**, **pytest-9-2-0**, **pytest-asyncio-1-5-0**, **redis-py-8-2-0**, **ruff-0-17-6**, **scrapling-0-5-1**, **scipy-1-18-1**, **sqlalchemy-2-1-9**, **tinydb-4-9-0**, **transformers-5-24-1**, **ty-0-0-111**, **uv-0-13-10**, **valkey-py-6-2-0**, **yfinance-1-8-0**
+
+### Added (skills-javascript)
+- **alpinejs-3-17-5**, **chart-js-4-6-2**, **cytoscape-3-35-0**, **daisyui-5-8-2**, **docx-preview-0-4-0**, **handlebars-4-7-10**, **hybrids-9-2-2**, **jco-1-42-0**, **katex-0-19-1**, **mermaid-12-3-0**, **oat-1-1-0**, **pinia-4-1-0**, **pixijs-8-23-0**, **pixijs-sound-6-0-3**, **pixijs-ui-2-4-1**, **plotly-js-4-3-0**, **react-19-3-1**, **regular-table-0-9-2**, **reveal-js-6-0-2**, **solid-1-9-16**, **solid-icons-2-0-0**, **solid-meta-0-29-8**, **solid-router-2-0-1**, **tailwindcss-4-3-5**, **tanstack-react-query-5-108-4**, **three-js-0-187-0**, **vega-lite-6-5-0**, **vue-3-5-46**, **vue-router-5-5-2**
+
+### Deprecated
+- The superseded previous version of each added package above, including react-19-3-0, pyomo-6-10-1, pyodide-314-0-2, pypdf-6-14-2, pytest-9-1-1, pytest-asyncio-1-4-0, redis-py-8-1-0, ruff-0-16-3, cytoscape-3-34-0, pulp-3-3-2, vue-router-5-2-0, scipy-1-17-1, tanstack-react-query-5-77-2, vega-lite-6-4-3, solid-router-1-0-0 and -2-0-0-next-35, solid-meta-0-29-4, duckdb-python-1-5-5, solid-1-9-13, docling-serve-1-29-0, mermaid-11-15-0, scrapling-0-4-12, pandas-3-0-3, docling-mcp-3-0-0, sqlalchemy-2-0-51, openmeteo-requests-1-7-2, tinydb-4-8-2, openai-python-3-19-2, transformers-5-14-1, oat-0-8-0, brython-3-14, black-26-5-1, basedpyright-1-39-10, ty-0-0-72, hybrids-9-1-22, katex-0-18-2, autogluon-1-5-0, uv-0-12-5, huggingface-hub-1-23-0, valkey-py-6-1-1, aiohttp-3-14-1, alpinejs-3-16-3, yfinance-1-5-1, plotly-py-6-8-0, regular-table-0-8-6, solid-icons-1-2-0
+
+### Changed
+- **README** — tables regenerated as each merge landed
+
+## 2026-10-23 — Brython 3.14 & 3.15
+
+### Added
+- **brython-3-14**, **brython-3-15** (skills-python)
+
+## 2026-10-05 — aiosqlite 0.22.1
+
+### Added
+- **aiosqlite-0-22-1** (skills-python)
+
+## 2026-10-04 — SolidJS Icons & Router
+
+### Added
+- **solid-icons-1-2-0**, **solid-router-2-0-0-next-35** (skills-javascript)
+
+## 2026-10-03 — LocAR.js, daisyUI, Category Deprecations, skman Grounding Rule
+
+### Added
+- **locar-0-2-12** — location-based AR (skills-javascript)
+- **daisyui-5-7-47** — deprecates 5.6.3 (skills-javascript)
+
+### Deprecated
+- **next** 15/16 and **zod** 3.25.36 skills (skills-javascript)
+- **PocketBase**, **MUI Material 6.5.0**, **MUI X 8.14.0** skills (skills-javascript)
+
+### Changed
+- **skman** — requires every skill's commands, flags, and gotchas to be grounded in source material actually read, to prevent hallucinated content
+
+## 2026-09-24 — tagged-jsx, SolidJS 2.0 RC, Oat, OpenAI Python
+
+### Added
+- **tagged-jsx-0-50-0-next-44**, **solid-2-0-0-rc-0** (skills-javascript)
+- **oat-0-8-0** — deprecates 0.7.1 (skills-javascript)
+- **openai-python-3-19-2** — deprecates 3.6.0 (skills-python)
+
+## 2026-09-12 — MUI, MUI X, TanStack Query, Zod
+
+### Added
+- **MUI Material**, **MUI X**, **TanStack Query**, **Zod** skills (skills-javascript)
+
+## 2026-09-10 — React & Next.js Consolidated into skills-javascript
+
+### Changed
+- React and Next.js skills moved from the core collection into skills-javascript
+- Next.js skill retargeted to 15.5.25; react 18.3.1 added, then both reorganized into consolidated **React 18/19** and **Next.js 15/16** skills (skills-javascript)
+
+## 2026-08-30 — Teich 0.3.6, OpenAI SDK 3.6.0, DSPy 3.3.1
+
+### Added
+- **teich-0-3-6** agent tracing data infrastructure (skills-python)
+- **openai-python-3-6-0** (skills-python)
+- DSPy skill bumped to 3.3.1 (skills-python)
+
+### Changed
+- **skman** — LFM2.5-2.6B reasoning-analysis assets added, example scripts moved
+
+## 2026-08-29 — openai-python 3.6.0, pi 0.84.3, dspy 3.3.1
+
+### Added
+- **openai-python-3-6-0** skill (skills-python)
+
+### Changed
+- **pi** skill upgraded to 0.84.3; **dspy** bumped to 3.3.1
+- **skman** — optimization scripts renamed with `example_` prefix, uv project files dropped
+
+## 2026-08-28 — dom-expressions, alpinejs-component, alpinejs
+
+### Added
+- **dom-expressions-0-50-0-next-44** — covering all five packages (skills-javascript)
+- **alpinejs-component-3-0-0** — light-DOM x-component directive (skills-javascript)
+- **alpinejs-3-16-3** — deprecates 3.15.12 (skills-javascript)
+
+## 2026-08-25 — PocketBase 0.40.1 + js-sdk, skman GEPA Scripts
+
+### Added
+- **pocketbase-0-40-1** with **js-sdk-0-28-0** — deprecates pinned 0.39.11 (skills-general)
+- **skman** — DSPy GEPA skill-optimization scripts (uv project setup, `pi` CLI driven reflection/evaluation, exact-answer verification, DSPy model setup skeleton)
+
+## 2026-08-23 — SLM Reliability Pass: example, tzip, webfetch
+
+### Changed
+- **example** — enforced never-read contract, removed anchor tokens, reliable branch selection for 2.6B-class models
+- **tzip** — trigger clarity, Gotchas stopping SLM misfires and SKILL.md re-reads, reliable mode switching
+- **webfetch** — reliably drivable by 2.6B-class models in all modes
+
+## 2026-08-19 — Example Skill & tzip Tightening
+
+### Added
+- **example** — "Hello" skill demonstrating the Agent Skills format (instructions in `03-hello` reference)
+
+### Changed
+- **tzip** — tightened Overview wording and precise mode-communication pattern
+
 ## 2026-08-15 — skman: Multi-Category README Tables
 
 ### Changed
