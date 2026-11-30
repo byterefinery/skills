@@ -90,19 +90,9 @@ rm -f "$TMP"
 
 | No | Skill | Description |
 |----|-------|-------------|
-| 1 | a2a | Agent2Agent (A2A) Protocol v1.0 — enables communication and interoperability between opaque agentic applications. Use when building A2A servers (exposing agents), A2A clients (connecting to agents), agent cards, multi-agent orchestration, or understanding how A2A complements MCP. Covers protocol data model, operations, protocol bindings (JSON-RPC, gRPC, HTTP/REST), streaming (SSE), push notifications, security, and Python SDK patterns. |
-| 2 | agent-plugins-spec | Agent Plugins Specification 1.0.0 — vendor-neutral standard for packaging AI agent extensions into distributable plugins. Use when creating, validating, or implementing Agent Plugins (plugin.json manifests, skills/ discovery, mcp.json MCP servers, client extensions, PLUGIN_ROOT/PLUGIN_DATA). Covers plugin package model, component discovery, manifest schema, MCP transports, placeholder expansion, and client conformance. |
-| 3 | agentskills | Agent Skills specification — the open format for extending AI agent capabilities. Use when creating, validating, or working with Agent Skills (SKILL.md files, frontmatter, progressive disclosure, skills-ref library). Covers directory structure, frontmatter fields, naming rules, validation, and best practices for portable, version-controlled agent skills. |
-| 4 | do | Meta skill for direct execution. Use when the user wants something done without analysis, assumptions, or extra output. It does exactly what is asked, nothing more, nothing less. |
-| 5 | example | Minimal example skill that demonstrates what an agent skill looks like without doing anything special. It answers with a fixed message, loads a reference file on demand for the Hello case, and runs a tiny demo shell script for other text. Use when the user asks for a skill example, wants to inspect the skill format, or asks to run or call the example skill. |
-| 6 | jump | Conditional branching — jump forward or backward to a named label and resume processing from that point. Deterministic conditions (math, logic) are evaluated via on-the-fly scripts. Only vague natural-language conditions fall back to LLM judgment. |
-| 7 | label | Logical time marker. Use when you need a named point of reference in the conversation that other skills or messages can anchor to. Like a label in C/C++ — a place you can jump back to. |
-| 8 | markdown | Converts documents to and from Markdown. Accepts local files or URLs (http/https). Use when the user needs to convert PDF, Word (docx), PowerPoint (pptx), OpenDocument (odt), or Excel (xlsx) files to Markdown, or convert Markdown to PDF or standalone single-file HTML. Handles formula evaluation in Excel before conversion. |
-| 9 | mcp | Model Context Protocol (MCP) specification reference — protocol architecture, transports, tools, resources, prompts, extensions, and message patterns. Use when building, debugging, or integrating MCP clients, servers, or SDKs. |
-| 10 | okf | Creates, validates, and manages Open Knowledge Format (OKF v0.2) bundles — directory trees of markdown concept documents with YAML frontmatter. Use with the `markdown` and `webfetch` skills to preprocess PDF, Office, and web sources into markdown; then OKF extracts concepts, writes linked documents with provenance/trust/freshness/lifecycle frontmatter, and enables querying by any frontmatter field. Uses okf.py for creating, validating, visiting, and searching OKF bundles. |
-| 11 | plan | Phase/task based workflow system with PLAN.md as single source of truth. Use when tackling projects that require structured iteration through Planning, Analysis, Design, Implementation, Testing, Deployment, Maintenance, etc phases with clear dependency graphs. |
-| 12 | spr | Compress text into Sparse Priming Representations (SPR) or decompress SPRs back to full text. Supports PDF/Office input via markdown conversion. Use when the user wants to compress content into SPR format, decompress/expand SPRs, or needs token-efficient knowledge representations for LLM context. |
-| 13 | tzip | Lightweight token-pruning communication mode that drops filler and hedging while keeping complete sentences and professional tone. Follows guidelines for code quality. Default intensity is lite. Use when user requests tzip, prune tokens, be concise, or needs efficient communication without losing clarity. |
+| 1 | do | Meta skill for direct execution. Use when the user wants something done without analysis, assumptions, or extra output. It does exactly what is asked, nothing more, nothing less. |
+| 2 | jump | Conditional branching — jump forward or backward to a named label and resume processing from that point. Deterministic conditions (math, logic) are evaluated via on-the-fly scripts. Only vague natural-language conditions fall back to LLM judgment. |
+| 3 | label | Logical time marker. Use when you need a named point of reference in the conversation that other skills or messages can anchor to. Like a label in C/C++ — a place you can jump back to. |
 <!-- /SKMAN:TABLE:byterefinery -->
 
 <!-- SKMAN:TABLE:general -->
@@ -178,6 +168,23 @@ rm -f "$TMP"
 | 50 | vue-router-5-5-2 | Vue Router 5.5.2 — the official client-side router for Vue 3. Covers route configuration and matching syntax (dynamic segments, custom regex, repeatable and optional params), nested routes, programmatic navigation, navigation guards with return-based results (next is deprecated), RouterLink/RouterView components, composition API, history modes, scroll behavior, dynamic routes, file-based routing via the core vue-router/vite plugin, and 5.5.x features including the experimental resolver-based router with typed params and query values, custom param parsers, data loaders with reroute, scroll restoration, and vapor mode. Use when working with Vue 3 routing, SPA navigation, client-side URL management, or migrating from Vue Router 4 or unplugin-vue-router. |
 | 51 | xlsx-js-0-18-5 | Parse, create, and manipulate Excel/spreadsheet files (XLSX, XLS, CSV, ODS, and more) in JavaScript/Node.js. Use when the user mentions xlsx, sheetjs, excel parsing, spreadsheet manipulation, csv export, xls read, ods conversion, or any task involving reading or writing spreadsheet data with the xlsx npm package (v0.18.5). |
 <!-- /SKMAN:TABLE:javascript -->
+
+<!-- SKMAN:TABLE:misc -->
+## Misc Skills
+
+| No | Skill | Description |
+|----|-------|-------------|
+| 1 | a2a | Agent2Agent (A2A) Protocol v1.0 — enables communication and interoperability between opaque agentic applications. Use when building A2A servers (exposing agents), A2A clients (connecting to agents), agent cards, multi-agent orchestration, or understanding how A2A complements MCP. Covers protocol data model, operations, protocol bindings (JSON-RPC, gRPC, HTTP/REST), streaming (SSE), push notifications, security, and Python SDK patterns. |
+| 2 | agent-plugins-spec | Agent Plugins Specification 1.0.0 — vendor-neutral standard for packaging AI agent extensions into distributable plugins. Use when creating, validating, or implementing Agent Plugins (plugin.json manifests, skills/ discovery, mcp.json MCP servers, client extensions, PLUGIN_ROOT/PLUGIN_DATA). Covers plugin package model, component discovery, manifest schema, MCP transports, placeholder expansion, and client conformance. |
+| 3 | agentskills | Agent Skills specification — the open format for extending AI agent capabilities. Use when creating, validating, or working with Agent Skills (SKILL.md files, frontmatter, progressive disclosure, skills-ref library). Covers directory structure, frontmatter fields, naming rules, validation, and best practices for portable, version-controlled agent skills. |
+| 4 | example | Minimal example skill that demonstrates what an agent skill looks like without doing anything special. It answers with a fixed message, loads a reference file on demand for the Hello case, and runs a tiny demo shell script for other text. Use when the user asks for a skill example, wants to inspect the skill format, or asks to run or call the example skill. |
+| 5 | markdown | Converts documents to and from Markdown. Accepts local files or URLs (http/https). Use when the user needs to convert PDF, Word (docx), PowerPoint (pptx), OpenDocument (odt), or Excel (xlsx) files to Markdown, or convert Markdown to PDF or standalone single-file HTML. Handles formula evaluation in Excel before conversion. |
+| 6 | mcp | Model Context Protocol (MCP) specification reference — protocol architecture, transports, tools, resources, prompts, extensions, and message patterns. Use when building, debugging, or integrating MCP clients, servers, or SDKs. |
+| 7 | okf | Creates, validates, and manages Open Knowledge Format (OKF v0.2) bundles — directory trees of markdown concept documents with YAML frontmatter. Use with the `markdown` and `webfetch` skills to preprocess PDF, Office, and web sources into markdown; then OKF extracts concepts, writes linked documents with provenance/trust/freshness/lifecycle frontmatter, and enables querying by any frontmatter field. Uses okf.py for creating, validating, visiting, and searching OKF bundles. |
+| 8 | plan | Phase/task based workflow system with PLAN.md as single source of truth. Use when tackling projects that require structured iteration through Planning, Analysis, Design, Implementation, Testing, Deployment, Maintenance, etc phases with clear dependency graphs. |
+| 9 | spr | Compress text into Sparse Priming Representations (SPR) or decompress SPRs back to full text. Supports PDF/Office input via markdown conversion. Use when the user wants to compress content into SPR format, decompress/expand SPRs, or needs token-efficient knowledge representations for LLM context. |
+| 10 | tzip | Lightweight token-pruning communication mode that drops filler and hedging while keeping complete sentences and professional tone. Follows guidelines for code quality. Default intensity is lite. Use when user requests tzip, prune tokens, be concise, or needs efficient communication without losing clarity. |
+<!-- /SKMAN:TABLE:misc -->
 
 <!-- SKMAN:TABLE:models -->
 ## Models Skills
@@ -282,9 +289,10 @@ rm -f "$TMP"
 | Category | Skills |
 |----------|--------|
 | core | 4 |
-| byterefinery | 13 |
+| byterefinery | 3 |
 | general | 9 |
 | javascript | 51 |
+| misc | 10 |
 | models | 15 |
 | python | 68 |
 

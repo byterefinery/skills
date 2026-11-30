@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2026-11-30 — skills-misc Collection; solid-router 1.0.3
+
+### Added
+- **solid-router-1-0-3** — @solidjs/router 1.0.3 (components, primitives, data APIs, response helpers, advanced patterns) (skills-javascript)
+
+### Deprecated
+- **solid-router-1-0-0** (skills-javascript)
+
+### Changed
+- **skills-byterefinery → skills-misc** — collection renamed; a2a, agent-plugins-spec, agentskills, example, markdown, mcp, okf, plan, spr, tzip moved to `.agents/skills-misc/` (`do`, `jump`, `label` remain in skills-byterefinery)
+- **README** — javascript and byterefinery tables regenerated, new misc table added (byterefinery 13 → 3, misc 10, total 160 unchanged)
+
 ## 2026-11-30 — General Collection Version Batch
 
 ### Added
