@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2026-11-30 — prompt_toolkit 3.0.53
+
+### Added
+- **prompt-toolkit-3-0-53** — python-prompt-toolkit 3.0.53 (prompts with completion/validation/highlighting, choice, dialogs, full screen applications, key bindings, filters, progress bars, formatted text, asyncio integration) (skills-python)
+
+### Changed
+- **README** — python table regenerated (68 → 69 skills; total 160 → 161)
+
 ## 2026-11-30 — skills-misc Collection; solid-router 1.0.3
 
 ### Added
