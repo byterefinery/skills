@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2026-12-03 — typesafe-sdk 0.7.6
+
+### Added
+- **typesafe-sdk-0-7-6** — typesafe-sdk 0.7.6 (Python SDK for the TypeSafe AI API; system_one with Noul/Choice/Score/Box questions, Image assets, sync/async clients, retry policy, typed errors) (skills-python)
+
+### Changed
+- **README** — python table regenerated (69 → 70 skills; total 161 → 162)
+
 ## 2026-11-30 — prompt_toolkit 3.0.53
 
 ### Added
